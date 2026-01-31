@@ -1,0 +1,57 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Remidial UCP2 Buku</string>
+
+    <!-- ===== BUKU ===== -->
+    <string name="entry_buku">Tambah Buku</string>
+    <string name="deskripsi_no_buku">Tidak ada data Buku. Tap + untuk menambah data</string>
+
+    <string name="judul_buku">Judul Buku*</string>
+    <string name="pengarang">Pengarang*</string>
+    <string name="tahun_terbit">Tahun Terbit*</string>
+    <string name="status_buku">Status Buku*</string>
+    <string name="kategori_buku">Kategori Buku*</string>
+
+    <string name="judul_buku1">Judul Buku :</string>
+    <string name="pengarang1">Pengarang :</string>
+    <string name="tahun_terbit1">Tahun Terbit :</string>
+    <string name="status_buku1">Status Buku :</string>
+    <string name="kategori_buku1">Kategori Buku :</string>
+
+    <string name="detail_buku">Detail Buku</string>
+    <string name="edit_buku">Edit Buku</string>
+    <string name="search_buku">Cari Buku...</string>
+
+    <!-- ===== KATEGORI ===== -->
+    <string name="entry_kategori">Tambah Kategori</string>
+    <string name="deskripsi_no_kategori">Tidak ada data Kategori. Tap + untuk menambah data</string>
+
+    <string name="nama_kategori">Nama Kategori*</string>
+    <string name="parent_kategori">Parent Kategori</string>
+
+    <string name="nama_kategori1">Nama Kategori :</string>
+    <string name="parent_kategori1">Parent Kategori :</string>
+
+    <string name="detail_kategori">Detail Kategori</string>
+    <string name="edit_kategori">Edit Kategori</string>
+    <string name="search_kategori">Cari Kategori...</string>
+
+    <!-- ===== UMUM ===== -->
+    <string name="required_field">* required fields</string>
+    <string name="btn_submit">Submit</string>
+    <string name="back">Back</string>
+
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+
+    <string name="delete">Hapus</string>
+    <string name="update">Edit</string>
+
+    <string name="attention">Perhatian</string>
+    <string name="tanya">Apakah anda yakin menghapus ini?</string>
+
+    <!-- Status Buku -->
+    <string name="tersedia">Tersedia</string>
+    <string name="dipinjam">Dipinjam</string>
+
+</resources>
